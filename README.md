@@ -1,7 +1,7 @@
 # Hamid Haji — Argoya AI
 
 **AI Agent Developer | Offline AI, Telegram Bots & Automation**
-Founder of **Argoya AI** · Mashhad, Iran · https://argoya-sahand8.vercel.app/
+Founder of **Argoya AI** · Mashhad · https://argoya-sahand8.vercel.app/
 
 We build offline-first AI agents and practical business automation: multi-agent systems, Telegram bots, email automation and Persian NLP — private by design, tested hard before delivery.
 
